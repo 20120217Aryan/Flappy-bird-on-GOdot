@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dv7ngq7mn7vwe"]
+
+[ext_resource type="Script" uid="uid://bdjns6t5huwyn" path="res://main.gd" id="1"]
+
+[node name="FlappyBird" type="Node2D" unique_id=1258788954]
+script = ExtResource("1")
